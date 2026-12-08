@@ -4,6 +4,8 @@
 이 저장소에 예제 프로젝트가 통째로 들어 있어서, 받아서 열기만 하면 바로 돌려 볼 수 있습니다.
 내 게임에 쓸 때는 스크립트 파일 하나(`construction_sequencer.gd`)만 복사하면 됩니다.
 
+▶ **실행 영상(9초):** [docs/demo.mp4](docs/demo.mp4) — 눌러서 바로 볼 수 있습니다.
+
 | 25% | 50% | 99% | 100% |
 |---|---|---|---|
 | ![](screenshots/build_025.png) | ![](screenshots/build_050.png) | ![](screenshots/build_099.png) | ![](screenshots/build_100.png) |
