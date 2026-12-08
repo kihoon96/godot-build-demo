@@ -1,0 +1,13 @@
+# Godot cache and generated files
+.godot/
+.import/
+export/
+exports/
+build/
+*.exe
+*.pck
+*.zip
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
